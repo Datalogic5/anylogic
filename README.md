@@ -123,3 +123,4 @@ Open **Model Properties > Time** and change the time unit field. All rates, dela
 Anylogic is a trademark of The AnyLogic Company. This page is an independent resource and is not affiliated with, endorsed by, or sponsored by The AnyLogic Company or its subsidiaries.
 
 <!-- m:147ecf0b9a -->
+
